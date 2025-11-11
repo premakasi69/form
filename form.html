@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        body
+        {   
+            
+            background-image: url("./sea.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin-top: 100px;
+            margin-left: 150px;
+            margin-right: 100px;
+        }
+        .title, .subtitle 
+        {
+            margin:0; /* gap remove aagum */
+            padding: 0;
+        }
+        .p1
+        {
+            border-bottom: 3px solid white;
+            width: 100%;
+        }
+        h1
+        {
+            color:white;
+        }
+        h2
+        {
+            color:brown;
+        }
+        .star
+        {
+            color: red;
+        }
+        .name,.Group,.form
+        {
+            display: block;
+            margin-bottom: 4px;
+            width: 350px;
+            height: 20px;
+            font-weight: bold;
+        }
+        .select
+        {
+            margin-bottom: 4px;
+            width: 356px;
+            height: 27px;
+            font-weight: normal;
+           
+        }
+        .dt
+        {
+            margin-bottom: 4px;
+            width: 350px;
+            height: 25px;
+            font-weight: normal;
+        
+        }
+        .chkGrup
+        {
+            display: block;
+            font-weight: normal;
+            margin-bottom: 8px;
+            font-size: medium;
+        }
+        
+        input[type='checkbox']
+        {
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border: 2px solid white;
+            border-color: black;
+            vertical-align: middle;
+            margin-bottom: 9px;
+        }
+        input[type='radio']
+        {
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border: 2px solid white;
+            border-color: black;
+            border-radius: 10px;
+            vertical-align: middle;
+            margin-bottom: 8px;
+        }
+
+        .btn
+        {
+            font-size: medium;
+            font-family: 'poppins';
+            width: 100px;
+            height: 40px;
+            color: white;
+            background-color: orangered;
+            border: none
+        }
+        
+        </style>
+</head>
+<body>
+    <header class="p1">
+    <h1 class="title">Tour Booking Form</h1>
+    <h2 class="subtitle">Note: * Mandatory Fields</h2>
+    </header >
+
+    <div class="name">
+    <form action="form.html" method="get">
+    <label for="name" class="form">Full Name:<span class="star">*</span></label>
+    <input type="text" id="name" name="name" class="Group"> 
+    <label for="email" class="form">Email Address:<span class="star">*</span></label>
+    <input type="text" id="email" name="email" class="Group">
+    <label for="package" class="form">Select Tour Package:<span class="star">*</span></label>
+    <select id="package" name="package" class="select">
+      <option value="">Select Package</option>
+      <option value="1">Ooty</option>
+      <option value="2">Kodaikanal</option>
+      <option value="3">munaar</option>
+      <option value="4">Kerala</option>
+      <option value="5">Thailand</option>
+    </select> 
+    <label for="person" class="form">Number Of Persons:<span class="star">*</span></label>
+    <input type="number" id="person" name="person" class="Group">
+    
+    
+    <label for="date" class="form">Date:<span class="star">*</span></label>
+    <input type="date" id="date" name="date" class="dt"> 
+
+
+    <label for="" class="form">What would you want to avail?<span class="star">*</span></label>
+
+    <label for="chk" class="chkGrup">
+    <input type="checkbox" id="chk">Boarding
+    </label>
+    <label for="my" class="chkGrup">
+    <input type="checkbox" id="my">Food   
+    </label>
+    <label for="for" class="chkGrup">
+    <input type="checkbox" id="for">Sight seeing   
+    </label>
+    <label for="" class="form">Terms and Conditions<span class="star">*</span></label>
+    <label for="radio" class="chkGrup">
+    <input type="radio" id="radio">I Agree
+    </label>
+
+
+    <button class="btn">BOOK NOW</button>
+    </form>
+</div>
+
+</body>
+</html>
